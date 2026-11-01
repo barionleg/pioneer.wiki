@@ -1,4 +1,6 @@
-Welcome to the [pioneer wiki](http://pioneerwiki.com)!
+[Welcome to the pioneer wiki!](https://github.com/barionleg/pioneer/wiki/Home/)
+
+[pioneer wiki](http://pioneerwiki.com)
 
 https://github.com/barionleg/pioneer/wiki/
 
